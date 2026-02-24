@@ -1,0 +1,33 @@
+.contact {
+  padding: var(--space-section) var(--container-padding);
+}
+
+.contact__inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+}
+
+.contact__intro {
+  margin: 0 0 var(--space-lg);
+  color: var(--color-text-muted);
+}
+
+.contact__links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-lg);
+}
+
+.contact__links a {
+  font-weight: 600;
+  font-size: 1.125rem;
+  display: inline-block;
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.contact__links a:hover {
+  transform: translateY(-2px);
+}
