@@ -4,5 +4,5 @@ import react from '@vitejs/plugin-react'
 // https://vite.dev/config/
 export default defineConfig({
   plugins: [react()],
-  base: '/portfolio/', // use '/' for username.github.io repo
+  base: '/', // use '/' for username.github.io repo
 })
