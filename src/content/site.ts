@@ -1,7 +1,7 @@
 export const site = {
   name: "Despean Kenyi",
-  title: "Full Stack Engineer",
-  tagline: "Node.js / Python / React",
+  title: "Full Stack Software Engineer",
+  tagline: "-",
   location: "Vancouver, Canada",
   email: "despean15@gmail.com",
   phone: "1-000-000-0000",

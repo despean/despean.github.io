@@ -3,6 +3,8 @@
   display: flex;
   align-items: center;
   padding: var(--space-4xl) var(--container-padding);
+  position: relative;
+  overflow: hidden;
 }
 
 .hero__inner {
@@ -76,4 +78,57 @@
 .hero__btn--secondary:hover {
   background: var(--color-accent);
   color: var(--color-bg);
+}
+
+.hero::before,
+.hero::after {
+  content: "";
+  position: absolute;
+  border-radius: 999px;
+  filter: blur(40px);
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.hero::before {
+  width: 260px;
+  height: 260px;
+  background: rgba(13, 148, 136, 0.25);
+  top: -80px;
+  left: -60px;
+  animation: hero-orb-1 22s ease-in-out infinite alternate;
+}
+
+.hero::after {
+  width: 220px;
+  height: 220px;
+  background: rgba(13, 148, 136, 0.18);
+  bottom: -60px;
+  right: -40px;
+  animation: hero-orb-2 26s ease-in-out infinite alternate;
+}
+
+@keyframes hero-orb-1 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(40px, 20px, 0) scale(1.05);
+  }
+  100% {
+    transform: translate3d(80px, 10px, 0) scale(1.02);
+  }
+}
+
+@keyframes hero-orb-2 {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-30px, -10px, 0) scale(1.08);
+  }
+  100% {
+    transform: translate3d(-70px, 10px, 0) scale(1.03);
+  }
 }
