@@ -28,7 +28,7 @@ export const experience: ExperienceItem[] = [
     role: "Software Developer",
     period: "2020 – 2022",
     bullets: [
-      "Developed backend services using Python, Django, and .NET.",
+      "Developed backend services using Python, Node.js, Django, and .NET.",
       "Built React-based dashboards and internal tools.",
       "Designed secure REST APIs with authentication and authorization.",
       "Integrated PostgreSQL and MS SQL using ORM frameworks.",
@@ -42,7 +42,7 @@ export const experience: ExperienceItem[] = [
     role: "Software Engineer",
     period: "2018 – 2020",
     bullets: [
-      "Contributed to enterprise systems using Python, C#, and web technologies.",
+      "Contributed to enterprise systems using Python, Node.js, C#, and web technologies.",
       "Built internal tools using Django and Flask.",
       "Supported API development and data processing pipelines.",
       "Led junior developers and student project teams.",

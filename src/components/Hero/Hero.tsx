@@ -14,8 +14,8 @@ export function Hero() {
           {site.title} <span className="hero__tagline">— {site.tagline}</span>
         </p>
         <p className="hero__sub">
-          Building production-grade web applications with React, TypeScript, Django & Python.
-        </p>
+          Building production ready applications
+=        </p>
         <div className="hero__ctas">
           <a href={resumeUrl} className="hero__btn hero__btn--primary" download>
             Download Resume
